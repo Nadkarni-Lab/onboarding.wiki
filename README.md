@@ -1,62 +1,63 @@
-# Glicksberg Lab Onboarding & SOP
+## Updating the Website
 
-This repository is a collaborative resource for onboarding information and standard operating procedures for the Glicksberg Lab.
+Once you have the login credentials, proceed to the [Wordpress dashboard](https://glicksberglab.com/wp-admin/index.php) to preview and publish new pages.
 
-## Getting started?
+### Adding Publications
 
-See [onboarding](./onboarding.md) steps and resources.
+Navigate to the "Add New" page under the "Publications" section of the left sidebar:
 
-## Contributing
+![Add New](addnew.png)
 
-Please update and improve this repository.  Create a new branch while making changes and ask a teammate to review before merging back to master.
+There you will see empty fields for the title and abstract as well as various metadata fields below:
 
-## Github Tutorials
+![Abstract Field](abstractfield.png)
 
-[Intro to Github (Website Only)](https://guides.github.com/activities/hello-world/)
+![Metadata Fields](metadata.png)
 
-[Command Line Cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
+The title and abstract fields at the top can be copied and pasted directly from the PubMed article preview. The main block text block should be filled with the abstract from the PubMed page.
 
-[Getting Started with Github Desktop](https://programminghistorian.org/en/lessons/retired/getting-started-with-github-desktop)
+**Year**: Year of publication.
 
-## Quicklinks
+**Pub Header**: See below instructions on copying the citation text into the "Citation" field. In the Pub Header field, paste the citation text minus the article title.
 
-### Communication Channels
+![Cite Button](citebutton.png)
 
-[HPIMS Slack](hpimsworkspace.slack.com)
+![Citation Text](citationtext.png)
 
-[Monday.com](http://glicksberg-lab.monday.com)
+**Author**: The authors can be copied from the first sentence of the citation text.
 
-[Lab Meeting Zoom Link](https://mssm.zoom.us/j/3874872930)
+**Journal**: Journal in which the article appeared.
 
-[Lab Meetings Repository (Schedule & Materials)](https://github.com/Glicksberg-Lab/LabMeetings)
+**DOI**: The DOI can be copied from the fourth sentence of the citation text, directly after the date of publication. For example, consider the following citation text:
 
+> Ramlall V, Thangaraj PM, Meydan C, Foox J, Butler D, Kim J, May B, De Freitas JK, Glicksberg BS, Mason CE, Tatonetti NP, Shapira SD. Immune complement and coagulation dysfunction in adverse outcomes of SARS-CoV-2 infection. Nat Med. 2020 Aug 3. **doi: 10.1038/s41591-020-1021-2**. Epub ahead of print. PMID: 32747830.
 
-### Development
+The DOI is **10.1038/s41591-020-1021-2**. The DOI is also listed under the title and authors on the PubMed page for the article.
 
-[Organization Github](https://github.com/orgs/Glicksberg-Lab/)
+**Citation**: On the PubMed page for the article, click the "Cite" action and copy the citation text to the clipboard before pasting it in the Pub Header field.
 
-[Add me to the Github](https://forms.gle/mqkwVoA95jBr9Lzb8)
+**Article Link**: On the PubMed page for the article, copy the link address by right clicking the button under the  "Full Text Links" section.
 
-### Scientific Review
+**PubMed Link**: Include a link to the PubMed page for the article.
 
-### Data
+![Article Link](articlelink.png)
 
-[HPIMS Internal Project Submission Form](https://app.smartsheet.com/b/form/e7c732ae60ec4236bf85103973b1efa9)
+**Download Paper**: Upload a .pdf file of the article.
 
-[Example Data Inventory](https://github.com/Glicksberg-Lab/registry_preprocessing)
+On this same page, there is a sidebar on the right hand side which contains more fields which must be completed.
 
+**Publication Date**: Under the "status and visibility" option, there is a hyperlink with the publication date. Clicking on this link directs to a popup calendar which allows you to select the publication date of the article.
 
-#### MSCIC
+![Pub Date](date.png)
 
-[MSCIC Onboarding Form](https://app.smartsheet.com/b/form/401a0e4404cc412fb7982c5f3022d9e0)
+**Tags**: Verify with Ben before adding tags relating to the subject of the article.
 
-[MSCIC Guide](./mscicguide.md)
+![Tags](tags.png)
 
+**Pub Types**: Type and select the relevant publication type: Book Chapter, Conference Paper, Journal Article, Perspective, Review, etc.
 
-### Troubleshooting
+![Pub Type](pubtype.png)
 
-[HPIMS Ticketing System](https://app.smartsheet.com/b/form/ab5208921ad64f02b322047d788a4605)
+**Featured Image**: Select an image related to the article, by either uploading a new file or choosing an image from the site's gallery.
 
-[HPIMS Ticket Status](https://app.smartsheet.com/b/publish?EQBCT=66732e9be090495cbd5022b8ed1b12a6)
-
-[VPN Setup Guide](https://itsecurity.mssm.edu/vpn-tunnel-with-f5bigclient/)
+![Featured Image](featuredimage.png)
