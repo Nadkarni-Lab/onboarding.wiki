@@ -28,7 +28,6 @@ RUTH is cloud-based so VPN /Tunnel is _not_ required to gain access.
 All members of the study team must upload their CV in RUTH under My Profile. For detailed guidance, refer to [The RUTH Guide](https://researchroadmap.mssm.edu/wp-content/uploads/2020/10/q-guide-ruth.pdf). Please note that the uploaded CV must list the current position held at MSHS.
 
 ### Data Access
-
 After the 1:1 meeting, you will be assigned to an existing project or you will start your own project. 
 
 To be part of MSCII umbrella IRB, please complete the [MSCII Onboarding Form](https://app.smartsheet.com/b/form/c5d4f7e97e3444ae9940949f47ab34da) to be added to the MSCIC Directory and start data access process.
@@ -44,3 +43,10 @@ Slides and videos on getting started are here: (https://labs.icahn.mssm.edu/min
 In case of access or password issues, the Academic IT Help Desk can be reached by phone at 212-241-7091 (ext. 47091), via email at [ASCIT@mssm.edu](mailto:ASCIT@mssm.edu), and in person at the Levy Library (Annenberg Building, 11th Floor) during the following hours:
     * Phone/Email -  Mon-Fri: 8am - 6pm, Sat & Sun: 12pm - 4pm
     * On-Site - Mon-Fri:  9am - 4pm
+
+## Useful Links
+|Link|Description|
+|----|-----------|
+|[https://msvpn.mssm.edu/](https://msvpn.mssm.edu/)|VPN for Mount Sinai network|
+|[https://outlook.office.com/mail](https://outlook.office.com/mail)|URL for accessing webmail and calendar within or outside of VPN (requires two factor authentication)|
+|[https://login.mountsinai.org/adfs/ls/idpinitiatedsignon](https://login.mountsinai.org/adfs/ls/idpinitiatedsignon)|Mount Sinai Single Sign On (SSO) to access multiple services within Mount Sinai|
