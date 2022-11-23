@@ -31,7 +31,7 @@ All members of the study team must upload their CV in RUTH under My Profile. For
 After the 1:1 meeting, you will be assigned to an existing project or you will start your own project. 
 
 To be part of MSCII umbrella IRB, please complete the [MSCII Onboarding Form](https://app.smartsheet.com/b/form/c5d4f7e97e3444ae9940949f47ab34da) to be added to the MSCIC Directory and start data access process.
-In order to obtain access to any data, you will need to complete the financial conflict of interest (FCOI) form in Sinai Central(https://sinaicentral.mssm.edu/). You will receive an email notification to complete the FCOI form when it is ready. Once you have provided your onboarding documents and signed the FCOI, access to an appropriate datasets will be granted.  Data is stored on the Minerva compute cluster.
+In order to obtain access to any data, you will need to complete the financial conflict of interest (FCOI) form in Sinai Central(https://sinaicentral.mssm.edu/). You will receive an email notification to complete the FCOI form when it is ready. Once you have provided your onboarding documents and signed the FCOI, access to an appropriate datasets will be granted. Data is stored on the Minerva compute cluster.
 
 If you need assistance or guidance to submit your own IRB, please refer to Mount Sinai PEAK [IRB UNIVERSITY](https://peak.mountsinai.org/learncenter.asp?id=178409&sessionid=3-3F045A42-D52A-4AF2-9DA5-6A051847D3CB&page=300) or contact [Huei Hsun](mailto:hueihsun.wen@mssm.edu).
 

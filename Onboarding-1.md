@@ -1,8 +1,8 @@
 # Onboarding
 
-* [ ] complete **online orientation** (provided by New Beginnings): https://peak.mountsinai.org/onboard.  You should receive an email from New Beginnings on your first day containing further instructions. The instructions can also be downloaded [here](New Hire NBO instructions.docx).
+* [ ] complete **online orientation** (New Beginnings): https://peak.mountsinai.org/onboard.  You should have received an email containing further instructions.
 
-* [ ] pick up **ID badge** on your first on-site day from the security office at **1468 Madison Ave**
+* [ ] pick up **ID badge** on your first on-site day from the security office at **1468 Madison Ave**.
 
 * [ ] **Fill out** the [New Beginnings in Your Department checklist](http://mountsinai.learn.taleo.net/files/upload/creative/NBdepartment.pdf) (also located in the [forms-and-docs folder of this repository](forms-and-docs/NBdepartment.pdf)), and review and sign the form with Girish.
 
@@ -10,7 +10,7 @@
 
 ## Sinai network access
 
-When your IT/Network access is established, you will be assigned an MSSM username, which can be used to access [Sinai Central](https://sinaicentral.mssm.edu/) and [your email](http://mail.mssm.edu).
+When your IT/Network access is established, you will be provided instructions on how to access work email.
 
 You can remotely access these resources with a VPN.
 
