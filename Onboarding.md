@@ -18,6 +18,10 @@
 
 * [ ] Our high-performance computing system is called Minerva. Please request an account here: <insert link>. Please note this requires a school, not hospital username. If you only have a hospital username, your manager has to make a SailPoint request for a school username before you can do this. Please watch the first two training videos/presentations here: <insert link>.
 
+* [ ] Resources on Minerva are allocated to 'projects'. We use two projects: `EHR_ML` and `mscic1`. Contact Ashwin.Sawant@mountsinai.org for access to the `EHR_ML` project as soon as you get access to Minerva.
+
+* [ ] Access to `mscic1` requires that you get added to an IRB protocol. Please submit an onboarding form here, which requires an updated CV and a bunch of CITI certificates: <add link>. Once this is done, contact Ashwin.Sawant@mountsinai.org to obtain database access.
+
 What the person helping with onboarding must know:
 * LIFE number - needed for EHS medical examination and PEAK training
 * name of the official supervisor - needed for several SailPoint requests which needed approval from the supervisor, or a designated manager
