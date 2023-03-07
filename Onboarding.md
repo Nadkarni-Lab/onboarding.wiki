@@ -1,12 +1,12 @@
-* [ ] After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable.
+* [ ] After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor and your date-of-hire, and make a note of it.
 
-* [ ] Mount Sinai's employee ID is called the 'LIFE Number'. You must know your LIFE Number to do many of the following tasks.
+* [ ] Mount Sinai's employee number is called the 'LIFE Number'. You must know your LIFE Number to do many of the following tasks.
 
-* [ ] Employee Health Services clearance (in-person), for on-site employees.
+* [ ] Health clearance by Employee Health Services will be in-person for on-site employees, and remotely in conjunction with certain laboratories, for remote employees.
 
 * [ ] Mandatory corporate educational courses are done in a system called PEAK. New employee orientation will be in PEAK, at least in part, and you will be asked to complete certain 'Modules' in that system, depending on your role.
 
-* [ ] Pick up ID badge from security by showing state ID or passport.
+* [ ] On-site employees should pick up their Mount Sinai ID card from security by showing state ID or passport. If a remote employee happens to visit on-site, arrangements can be made for them to obtain their ID card on arrival, by sending an email to deborah.tarulli@mssm.edu.
 
 * [ ] IT will send instructions to access work email account, which also serve as login credentials for several Sinai systems.
 
@@ -14,7 +14,7 @@
 
 * [ ] For research and ethics compliance training, we use the CITI Program. Please complete the following modules.
 
-* [ ] Our IRB submission/approval system is called RUTH. Please request access to the system.
+* [ ] Our IRB submission/approval system is called RUTH. You can log in to the system at https://ruth.mssm.edu. The first step should be to upload your CV in PDF format as follows: Use the format `CV_FirstName_LastName_YY_MM_DD.pdf` for the filename. Then click on your name at the upper right corner of the screen → 'My Profile' → 'Upload CV' and upload the PDF file. If you have any problems with this, please send an email to esupport@mountsinai.org for support.
 
 * [ ] Our high-performance computing system is called Minerva. Please request an account here: <insert link>. Please note this requires a school, not hospital username. If you only have a hospital username, your manager has to make a SailPoint request for a school username before you can do this. Please watch the first two training videos/presentations here: <insert link>.
 
@@ -22,6 +22,11 @@
 
 * [ ] Access to `mscic1` requires that you get added to an IRB protocol. Please submit an onboarding form here, which requires an updated CV and a bunch of CITI certificates: <add link>. Once this is done, contact Ashwin.Sawant@mountsinai.org to obtain database access.
 
-What the person helping with onboarding must know:
-* LIFE number - needed for EHS medical examination and PEAK training
-* name of the official supervisor - needed for several SailPoint requests which needed approval from the supervisor, or a designated manager
+Employee benefits:
+* [ ] Employee benefits include health insurance, disability insurance, life insurance, healthcare and dependent care reimbursement accounts, commuter plans, paid time off, retirement plans, backup childcare and telehealth for pregnancy support.
+* [ ] If you are a new hire or otherwise newly eligible for benefits, your coverage will begin on your first day of work only if it is also the first day of the month. If your hire date is not the first day of the month, your coverage will begin on the first day of the following month.
+* [ ] Newly hired and otherwise newly eligible faculty must enroll within 30 days (from date of hire or new eligibility date). Those who do not enroll in BeneFlex by the last day of the enrollment period (30 days from date of hire or newly eligible date) will be assigned limited coverage until the annual open enrollment period or a qualifying event occurs.
+* [ ] Enrollment: Sinai Cloud at https://ejis.login.us6.oraclecloud.com/. First, log-in using Mount Sinai credentials, then click the icon with three horizontal lines at the top left → Me → Benefits → Enroll Here.
+* [ ] Please note that you must register for backup childcare with Bright Horizons well in advance of using it, by following instructions above.
+* [ ] Detailed information about employee benefits, including backup childcare is at http://intranet1.mountsinai.org/HumanResources/Benefits/index.asp.
+* [ ] In addition, consider whether you need additional individual life insurance or disability insurance. Consultation with a financial planner may be helpful.
