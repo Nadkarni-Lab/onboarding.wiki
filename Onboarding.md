@@ -31,7 +31,7 @@ Please note this requires a school, not hospital username. If you only have a ho
 
 * [ ] **Get added to Umbrella IRB Protocol:** Access to `mscic1` requires that you get added to an IRB protocol. Please submit an onboarding form here, which requires an updated CV and a bunch of CITI certificates: https://app.smartsheet.com/b/form/c5d4f7e97e3444ae9940949f47ab34da. This may take 2-4 weeks, and you will receive an email when it is done. Then contact Ashwin.Sawant@mountsinai.org to obtain database access.
 
-Employee benefits:
+**Employee benefits:**
 * [ ] Employee benefits include health insurance, disability insurance, life insurance, healthcare and dependent care reimbursement accounts, commuter plans, paid time off, retirement plans, backup childcare and telehealth for pregnancy support.
 * [ ] If you are a new hire or otherwise newly eligible for benefits, your coverage will begin on your first day of work only if it is also the first day of the month. If your hire date is not the first day of the month, your coverage will begin on the first day of the following month.
 * [ ] Newly hired and otherwise newly eligible faculty must enroll within 30 days (from date of hire or new eligibility date). Those who do not enroll in BeneFlex by the last day of the enrollment period (30 days from date of hire or newly eligible date) will be assigned limited coverage until the annual open enrollment period or a qualifying event occurs.
