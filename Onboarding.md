@@ -1,6 +1,4 @@
-* [ ] After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor, your department and your date-of-hire, and make a note of it.
-
-* [ ] Mount Sinai's employee number is called the 'LIFE Number'. You must know your LIFE Number to do many of the following tasks.
+* [ ] **First Things:** After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor, your department and your date-of-hire. Mount Sinai's employee number is called the 'LIFE Number'. Take note of all these.
 
 * [ ] **Health clearance:** Health clearance by Employee Health Services will be in-person for on-site employees, and remotely in conjunction with certain laboratories, for remote employees.
 
