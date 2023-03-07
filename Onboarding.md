@@ -1,18 +1,18 @@
-* [ ] After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor and your date-of-hire, and make a note of it.
+* [ ] After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor, your department and your date-of-hire, and make a note of it.
 
 * [ ] Mount Sinai's employee number is called the 'LIFE Number'. You must know your LIFE Number to do many of the following tasks.
 
-* [ ] Health clearance by Employee Health Services will be in-person for on-site employees, and remotely in conjunction with certain laboratories, for remote employees.
+* [ ] **Health clearance:** Health clearance by Employee Health Services will be in-person for on-site employees, and remotely in conjunction with certain laboratories, for remote employees.
 
-* [ ] Mandatory corporate educational courses are done in a system called PEAK. New employee orientation will be in PEAK, at least in part, and you will be asked to complete certain 'Modules' in that system, depending on your role.
+* [ ] **Mandatory corporate training:** Mandatory corporate educational courses are done in a system called PEAK. New employee orientation will be in PEAK, at least in part, and you will be asked to complete certain 'Modules' in that system, depending on your role.
 
-* [ ] On-site employees should pick up their Mount Sinai ID card from security by showing state ID or passport. If a remote employee happens to visit on-site, arrangements can be made for them to obtain their ID card on arrival, by sending an email to deborah.tarulli@mssm.edu.
+* [ ] **ID badge:** On-site employees should pick up their Mount Sinai ID card from security by showing state ID or passport. If a remote employee happens to visit on-site, arrangements can be made for them to obtain their ID card on arrival, by sending an email to deborah.tarulli@mssm.edu.
 
-* [ ] IT will send instructions to access work email account, which also serve as login credentials for several Sinai systems.
+* [ ] **Work email:** IT will send instructions to access work email account, which also serve as login credentials for several Sinai systems.
 
-* [ ] 2-factor authentication (2FA) is required to access most systems remotely, and some services even on campus. First, the manager must create a request for this in a system called SailPoint, and then the initial registration for 2FA can be done by you (a) from most computers on-campus, or (b) by calling IT Help Desk from off-campus.
+* [ ] **2FA and remote access:** 2-factor authentication (2FA) is required to access most systems remotely, and some services even on campus. First, the manager must create a request for this in a system called SailPoint, and then the initial registration for 2FA can be done by you (a) from most computers on-campus, or (b) by calling IT Help Desk from off-campus.
 
-* [ ] For research and ethics compliance training, we use the CITI Program. Go to https://www.citiprogram.org. Click Register → Find 'Icahn School of Medicine at Mount Sinai (SSO)' in Select Your Organizational Affiliation → 'I agree' checkboxes → 'Log in...' → Use Mount Sinai credentials to log in → Click your name on the top right → Profiles → Institutional Profiles → click 'Edit Profile' next to Icahn School of Medicine at Mount Sinai → ensure email address is the correct Mount Sinai email address, Employee Number should be your LIFE Number mentioned above, Department = Internal Medicine unless advised otherwise, and choose whatever Role best fits your job → Update.
+* [ ] **Ethics training:** For research and ethics compliance training, we use the **CITI Program**. Go to https://www.citiprogram.org. Click Register → Find 'Icahn School of Medicine at Mount Sinai (SSO)' in Select Your Organizational Affiliation → 'I agree' checkboxes → 'Log in...' → Use Mount Sinai credentials to log in → Click your name on the top right → Profiles → Institutional Profiles → click 'Edit Profile' next to Icahn School of Medicine at Mount Sinai → ensure email address is the correct Mount Sinai email address, Employee Number should be your LIFE Number mentioned above, Department = Internal Medicine unless advised otherwise, and choose whatever Role best fits your job → Update.
 Then please complete the following modules:
 ** Investigators/Research Staff
 ** Good Clinical Practice
@@ -20,16 +20,16 @@ Then please complete the following modules:
 ** Data Security and HIPAA - Research Update
 ** Biomedical Responsible Conduct in Research - Rigor, Reproducibility, and Ethical Behavior in Biomedical Research
 
-* [ ] Our IRB submission/approval system is called RUTH. You can log in to the system at https://ruth.mssm.edu. The first step should be to upload your CV in PDF format as follows: Use the format `CV_FirstName_LastName_YY_MM_DD.pdf` for the filename. Then click on your name at the upper right corner of the screen → 'My Profile' → 'Upload CV' and upload the PDF file. If you have any problems with this, please send an email to esupport@mountsinai.org for support.
+* [ ] **IRB System:** Our IRB submission/approval system is called RUTH. You can log in to the system at https://ruth.mssm.edu. The first step should be to upload your CV in PDF format as follows: Use the format `CV_FirstName_LastName_YY_MM_DD.pdf` for the filename. Then click on your name at the upper right corner of the screen → 'My Profile' → 'Upload CV' and upload the PDF file. If you have any problems with this, please send an email to esupport@mountsinai.org for support.
 
-* [ ] Our high-performance computing system is called Minerva. Please request an account here: https://acctreq.hpc.mssm.edu/. The PI's Name is 'Girish Nadkarni' and Department is 'Medicine', unless you have been advised otherwise.
+* [ ] **HPC System:** Our high-performance computing system is called Minerva. Please request an account here: https://acctreq.hpc.mssm.edu/. The PI's Name is 'Girish Nadkarni' and Department is 'Medicine', unless you have been advised otherwise.
 Please note this requires a school, not hospital username. If you only have a hospital username, your manager has to make a SailPoint request for a school username before you can do this.
 
-* [ ] Minerva uses a console (text)-based Linux interface. Please familiarize yourself with the basic tutorials here so you can be productive: https://labs.icahn.mssm.edu/minervalab/resources/the-minerva-user-group-and-training-classes/. At a minimum, review the September 21, 2022 and September 30, 2022 presentations and recordings.
+* [ ] **HPC System Training:** Minerva uses a console (text)-based Linux interface. Please familiarize yourself with the basic tutorials here so you can be productive: https://labs.icahn.mssm.edu/minervalab/resources/the-minerva-user-group-and-training-classes/. At a minimum, review the September 21, 2022 and September 30, 2022 presentations and recordings.
 
-* [ ] Resources on Minerva are allocated to 'projects'. We use two projects: `EHR_ML` and `mscic1`. Contact Ashwin.Sawant@mountsinai.org for access to the `EHR_ML` project as soon as you get access to Minerva.
+* [ ] **Project Access:** Resources on Minerva are allocated to 'projects'. We use two projects: `EHR_ML` and `mscic1`. Contact Ashwin.Sawant@mountsinai.org for access to the `EHR_ML` project as soon as you get access to Minerva.
 
-* [ ] Access to `mscic1` requires that you get added to an IRB protocol. Please submit an onboarding form here, which requires an updated CV and a bunch of CITI certificates: https://app.smartsheet.com/b/form/c5d4f7e97e3444ae9940949f47ab34da. This may take 2-4 weeks, and you will receive an email when it is done. Then contact Ashwin.Sawant@mountsinai.org to obtain database access.
+* [ ] **Get added to Umbrella IRB Protocol:** Access to `mscic1` requires that you get added to an IRB protocol. Please submit an onboarding form here, which requires an updated CV and a bunch of CITI certificates: https://app.smartsheet.com/b/form/c5d4f7e97e3444ae9940949f47ab34da. This may take 2-4 weeks, and you will receive an email when it is done. Then contact Ashwin.Sawant@mountsinai.org to obtain database access.
 
 Employee benefits:
 * [ ] Employee benefits include health insurance, disability insurance, life insurance, healthcare and dependent care reimbursement accounts, commuter plans, paid time off, retirement plans, backup childcare and telehealth for pregnancy support.
