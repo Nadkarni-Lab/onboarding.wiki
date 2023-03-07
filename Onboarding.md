@@ -36,4 +36,4 @@ Please note this requires a school, not hospital username. If you only have a ho
 * [ ] **Enrollment procedure:** Sinai Cloud at https://ejis.login.us6.oraclecloud.com/. First, log-in using Mount Sinai credentials, then click the icon with three horizontal lines at the top left → Me → Benefits → Enroll Here.
 * [ ] **Special note about childcare:** Please note that you must register for backup childcare with Bright Horizons well in advance of using it, by following instructions above. They may also ask for updated health forms signed by a pediatrician at regular intervals.
 * [ ] **Details:** Detailed information about employee benefits, including backup childcare is at http://intranet1.mountsinai.org/HumanResources/Benefits/index.asp.
-* [ ] **Misc note:** In addition, consider whether you need additional individual life insurance or disability insurance. Consultation with a financial planner may be helpful.
+* [ ] **Misc note:** In addition, consider whether you need additional individual life insurance or disability insurance, separately from what is provided by your employer. Consultation with a financial planner may be helpful.
