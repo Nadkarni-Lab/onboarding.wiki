@@ -1,4 +1,4 @@
-* **First Things:** After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor, your department and your date-of-hire. Mount Sinai's employee number is called the 'LIFE Number'. Take note of all these.
+* [ ] **First Things:** After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor, your department and your date-of-hire. Mount Sinai's employee number is called the 'LIFE Number'. Take note of all these.
 
 * [ ] **Health clearance:** Health clearance by Employee Health Services will be in-person for on-site employees, and remotely in conjunction with certain laboratories, for remote employees.
 
@@ -12,11 +12,11 @@
 
 * [ ] **Ethics training:** For research and ethics compliance training, we use the **CITI Program**. Go to https://www.citiprogram.org. Click Register → Find 'Icahn School of Medicine at Mount Sinai (SSO)' in Select Your Organizational Affiliation → 'I agree' checkboxes → 'Log in...' → Use Mount Sinai credentials to log in → Click your name on the top right → Profiles → Institutional Profiles → click 'Edit Profile' next to Icahn School of Medicine at Mount Sinai → ensure email address is the correct Mount Sinai email address, Employee Number should be your LIFE Number mentioned above, Department = Internal Medicine unless advised otherwise, and choose whatever Role best fits your job → Update.
 Then please complete the following modules:
-** Investigators/Research Staff
-** Good Clinical Practice
-** Data Security and HIPAA
-** Data Security and HIPAA - Research Update
-** Biomedical Responsible Conduct in Research - Rigor, Reproducibility, and Ethical Behavior in Biomedical Research
+  - Investigators/Research Staff
+  - Good Clinical Practice
+  - Data Security and HIPAA
+  - Data Security and HIPAA - Research Update
+  - Biomedical Responsible Conduct in Research - Rigor, Reproducibility, and Ethical Behavior in Biomedical Research
 
 * [ ] **IRB System:** Our IRB submission/approval system is called RUTH. You can log in to the system at https://ruth.mssm.edu. The first step should be to upload your CV in PDF format as follows: Use the format `CV_FirstName_LastName_YY_MM_DD.pdf` for the filename. Then click on your name at the upper right corner of the screen → 'My Profile' → 'Upload CV' and upload the PDF file. If you have any problems with this, please send an email to esupport@mountsinai.org for support.
 
