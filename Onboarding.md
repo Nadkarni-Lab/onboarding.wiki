@@ -8,7 +8,7 @@
 
 * [ ] **Work email:** IT will send instructions to access work email account, which also serve as login credentials for several Sinai systems.
 
-* [ ] **2FA and remote access:** 2-factor authentication (2FA) is required to access most systems remotely, and some services even on campus. First, the manager must create a request for this in a system called SailPoint, and then the initial registration for 2FA can be done by you (a) from most computers on-campus, or (b) by calling IT Help Desk from off-campus.
+* [ ] **2FA and remote access:** 2-factor authentication (2FA) is required to access most systems remotely, and some services even on campus. First, the manager must create a request for this in a system called SailPoint, and then the initial registration for 2FA can be done (a) yourself from most computers on-campus, or (b) by calling IT Help Desk from off-campus.
 
 * [ ] **Ethics training:** For research and ethics compliance training, we use the **CITI Program**. Go to https://www.citiprogram.org. Click Register → Find 'Icahn School of Medicine at Mount Sinai (SSO)' in Select Your Organizational Affiliation → 'I agree' checkboxes → 'Log in...' → Use Mount Sinai credentials to log in → Click your name on the top right → Profiles → Institutional Profiles → click 'Edit Profile' next to Icahn School of Medicine at Mount Sinai → ensure email address is the correct Mount Sinai email address, Employee Number should be your LIFE Number mentioned above, Department = Internal Medicine unless advised otherwise, and choose whatever Role best fits your job → Update.
 Then please complete the following modules, and save each certificate as a PDF, because they will be needed for one of the tasks below.
