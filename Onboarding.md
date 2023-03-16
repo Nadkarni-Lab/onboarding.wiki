@@ -18,7 +18,7 @@ Then please complete the following modules, and save each certificate as a PDF, 
   - Data Security and HIPAA - Research Update
   - Biomedical Responsible Conduct in Research - Rigor, Reproducibility, and Ethical Behavior in Biomedical Research
 
-* [ ] **Sinai Central:** A legacy system from which some information is still pulled to populate other systems. We must ensure your 'Preferred Email' address is correct. You can log in at https://sinaicentral.mountsinai.org. Then click the '+' icon at the top left → Personal Profile → Sinai1 Profile. Ensure your @mountsinai.org, @mssm.edu or @icahn.mssm.edu email address is set as 'Preferred'. This is necessary for the next step.
+* [ ] **Sinai Central:** A legacy system from which some information is still pulled to populate other systems. We must ensure your 'Preferred Email' address is correct. You can log in at https://sinaicentral.mountsinai.org. Then click the '+' icon at the top left → Personal Profile → Sinai1 Profile. Ensure your @mountsinai.org, @mssm.edu or @icahn.mssm.edu email address is set as 'Preferred'. This is necessary for the next step. If your work email address doesn't appear, click on 'Contact Info' on the left, add it and then set that as the 'Preferred' email address.
 
 * [ ] **IRB System:** Our IRB submission/approval system is called RUTH. You can log in to the system at https://ruth.mssm.edu. The first step should be to upload your CV in PDF format as follows: Use the format `CV_FirstName_LastName_YY_MM_DD.pdf` for the filename. Then click on your name at the upper right corner of the screen → 'My Profile' → 'Upload CV' and upload the PDF file. If you have any problems with this, please send an email to esupport@mountsinai.org for support.
 
