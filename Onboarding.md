@@ -31,6 +31,8 @@ Please note this requires a school, not hospital username. If you only have a ho
 
 * [ ] **Get added to Umbrella IRB Protocol:** Access to `mscic1` requires that you get added to an IRB protocol. Please submit an onboarding form here, which requires an updated CV and a bunch of CITI certificates: https://app.smartsheet.com/b/form/c5d4f7e97e3444ae9940949f47ab34da. This may take 2-4 weeks, and you will receive an email when it is done. Then contact Ashwin.Sawant@mountsinai.org to obtain database access.
 
+* [ ] **Compliant storage of PHI:** A Mount Sinai issued computer, Mount Sinai's work OneDrive, Outlook and HPC's Minerva system are the only systems where Protected Health Information (PHI) or confidential information can be stored. Personal computers or other cloud solutions should not be used to store PHI.
+
 **Employee benefits:**
 * [ ] **List of benefits:** Employee benefits include health insurance, disability insurance, life insurance, healthcare and dependent care reimbursement accounts, commuter plans, paid time off, retirement plans, backup childcare and telehealth for pregnancy support.
 * [ ] **Start of coverage:** If you are a new hire or otherwise newly eligible for benefits, your coverage will begin on your first day of work only if it is also the first day of the month. If your hire date is not the first day of the month, your coverage will begin on the first day of the following month.
