@@ -1,6 +1,6 @@
 * [ ] **First Things:** After an offer letter has been signed, you will be contacted for educational credentials, work authorization documents and housing application, as may be applicable. Ask them for the name of your official supervisor, department, date-of-hire and employee number (LIFE Number). These may be needed later.
 
-* [ ] **Health clearance:** Health clearance by Employee Health Services will be in-person for on-site employees, and remotely in conjunction with certain laboratories, for remote employees.
+* [ ] **Health clearance:** Health clearance by Employee Health Services will be in-person for on-site employees, and remotely in conjunction with outside lab companies, for remote employees.
 
 * [ ] **Mandatory corporate training:** Mandatory corporate educational courses are done in a system called PEAK. New employee orientation will be in PEAK, at least in part, and you will be asked to complete certain 'Modules' in that system, depending on your role.
 
